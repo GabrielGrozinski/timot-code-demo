@@ -1,0 +1,14 @@
+Timot Code: O Evangelho do Fim - atribuições
+
+Vestido de Maria: "MedievalDress", de punkduck (MakeHuman Community),
+licença Creative Commons Atribuição 4.0 (CC BY 4.0), recolorido e renderizado.
+https://creativecommons.org/licenses/by/4.0/
+
+Movimento de corrida de Timot: The data used in this project was obtained from
+mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.
+
+Outros movimentos dos personagens: Rokoko (rokoko.com) e Quaternius (CC0).
+
+Fontes: EB Garamond (EBGaramond-OFL.txt) e Forum (Forum-OFL.txt), SIL OFL 1.1.
+
+Motor do jogo: Phaser 4, licença MIT (Phaser-MIT.txt).
